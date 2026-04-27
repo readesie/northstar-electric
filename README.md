@@ -53,7 +53,31 @@ Data engineering doesn't replace the founder's instincts. It **amplifies** them 
 
 Here's how 25+ years of enterprise-grade data work translates directly to Northstar Electric problems:
 
-### 1. Job Costing & Profitability Analytics
+### 1. 🏆 A/R Aging Analysis ← **Start Here**
+**The Problem:** Electrical contractors routinely carry 60–120 days of unpaid invoices without a clear picture of total exposure. Cash is sitting in someone else's bank account. The owner knows certain customers are slow payers — but probably doesn't know the aggregate number.
+
+**The Reade Solution:**
+- ETL pipeline: QuickBooks invoice export → aging buckets (Current / 31–60 / 61–90 / 90+)
+- Chronic slow-pay customer identification: flag anyone with 2+ invoices over 60 days
+- Weekly A/R summary delivering the one number that matters: *total outstanding over 90 days*
+
+**Skills Applied:** SQL/ETL, Python/Pandas, automated reporting, cash-flow discipline applied across financial services clients
+
+---
+
+### 2. 🏆 Certification & License Expiration Tracker ← **Start Here Too**
+**The Problem:** Electricians must maintain state licenses, OSHA certifications, arc flash training, and CDL renewals. A lapsed cert means failed inspections, voided insurance claims, or state fines. Most small contractors track this in someone's head or on a sticky note.
+
+**The Reade Solution:**
+- Database of every employee credential with expiration date
+- Tiered alert system: EXPIRED / RED (30 days) / AMBER (60 days) / YELLOW (90 days)
+- Automated weekly email: *"Two certifications expired. Eight expire this month. Here's the list."*
+
+**Skills Applied:** Python, scheduled automation, the same SLA-compliance discipline from 99%+ uptime work at Optum and Delta Dental
+
+---
+
+### 3. 🏆 Job Costing & Profitability Analytics ← **And Here Third**
 **The Problem:** Electrical contractors often win jobs based on estimated labor and materials, but rarely close the loop on whether the job was actually profitable after actuals.
 
 **The Reade Solution:**
@@ -129,28 +153,35 @@ Here's how 25+ years of enterprise-grade data work translates directly to Norths
 ## 📁 Repository Structure
 
 ```
-ohio-electric-northstar/
+northstar-electric/
 │
 ├── README.md                          ← You are here ✦
 │
 ├── docs/
 │   ├── value-proposition.md           ← Deep-dive narrative proposal
-│   ├── skill-crosswalk.md             ← Résumé skills mapped to OES problems
+│   ├── skill-crosswalk.md             ← Résumé skills mapped to NE problems
 │   └── roadmap.md                     ← Phased 90-day engagement plan
 │
-├── pipelines/
-│   ├── job-costing/                   ← Sample job cost ETL schema + Python stub
-│   ├── customer-analytics/            ← Customer churn model skeleton
-│   └── rate-monitoring/               ← Kafka/REST rate ingestion stub
+├── scripts/                           ← All runnable pipelines
+│   ├── ar_aging.py                    ← 🏆 A/R aging + chronic slow-pay flags
+│   ├── cert_tracker.py                ← 🏆 Certification/license expiration alerts
+│   ├── job_cost_etl.py                ← 🏆 Job estimate vs. actuals + margin
+│   ├── customer_churn_score.py        ← Retail electric renewal risk scoring
+│   └── rate_alert_pipeline.py         ← Rate spread monitor (Phase 3)
+│
+├── data/                              ← Sample data (replace with real exports)
+│   ├── ar/                            ← accounts_receivable.csv
+│   ├── estimates/                     ← job_estimates.csv
+│   ├── actuals/                       ← job_actuals.csv
+│   ├── certifications/                ← employee_certifications.csv
+│   ├── customers/                     ← retail_customers.csv
+│   ├── usage/                         ← usage_history.csv (12 months)
+│   ├── rates/                         ← wholesale_rates.csv (30 days, hourly)
+│   └── scheduling/                    ← crew_schedule.csv
 │
 ├── dashboards/
 │   ├── owners-dashboard-mockup.md     ← Wireframe of the Monday morning report
 │   └── power-bi-notes.md              ← Notes on standing up Power BI for SMB
-│
-├── scripts/
-│   ├── job_cost_etl.py                ← Python ETL starter: job estimate → actuals
-│   ├── customer_churn_score.py        ← Churn risk scoring skeleton
-│   └── rate_alert_pipeline.py         ← Rate spread alert stub
 │
 └── .github/
     └── CONTRIBUTING.md                ← For when the team grows

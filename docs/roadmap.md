@@ -29,42 +29,66 @@ The owner says: *"Yes, that's the thing I'd want to see first."*
 ---
 
 ## Phase 2: Light (Days 31–60)
-*Goal: Deliver the first visible value.*
+*Goal: Deliver three fast wins that produce immediate, visible value.*
 
-### Activities
-- Build the Owner's Dashboard v1 — pulling from the highest-signal data sources identified in Phase 1
-- Automate one report the owner or a staff member currently builds manually (saves real time immediately)
-- Stand up basic data infrastructure: Python environment, MySQL or SQLite staging database, scheduled job runner (cron or Airflow lightweight)
-- Document everything: every pipeline has a runbook, every scheduled job has a description
+The three pipelines below were identified as the highest-ROI, lowest-disruption wins for a business of this type. Each one runs against a simple CSV export from QuickBooks or a spreadsheet — no new software required.
 
-### Deliverables
-- **Owner's Dashboard v1**: delivered to inbox every Monday morning, no login required
-- **First Automated Report**: the one that saves someone 30–60 minutes per week
-- **Infrastructure Runbook**: how to restart anything, what to do when something breaks
+### Win 1: A/R Aging Report (Week 5)
+**Why first:** Most electrical contractors are carrying 30–120 days of unpaid invoices without a clear picture of total exposure. The 90+ day bucket total is almost always a number the owner has never seen in one place. This pipeline produces that number in minutes and identifies chronic slow-pay customers by name.
+
+**Deliverable:** `ar_aging.py` → weekly A/R aging report bucketed into Current / 31–60 / 61–90 / 90+ with chronic slow-payer flag list.
+
+**Conversation starter:** *"Here's every open invoice, aged. Here's who owes you the most and for how long. Here's the total you'd have in the bank if everyone paid on time."*
+
+---
+
+### Win 2: Certification & License Tracker (Week 6)
+**Why second:** A lapsed electrician's license or expired OSHA cert can mean a failed inspection, a voided insurance claim, or a state labor board fine — any of which costs more than this entire project. Most small contractors track this by memory or a sticky note. One missed renewal is a bad day.
+
+**Deliverable:** `cert_tracker.py` → tiered alert report (EXPIRED / RED / AMBER / YELLOW / OK) for every employee credential, delivered by email before expiration windows hit.
+
+**Conversation starter:** *"Two certifications are already expired. Eight expire within 30 days. Here's the list, sorted by urgency."*
+
+---
+
+### Win 3: Job Cost Close-Out (Week 7–8)
+**Why third:** Electrical contractors win or lose jobs on the estimate, but rarely close the loop on whether the job was actually profitable. This pipeline joins estimates to actuals and flags every job that went over budget by more than 10%.
+
+**Deliverable:** `job_cost_etl.py` → job profitability report by job type, with over-budget flag list and first RCA on the worst offender.
+
+**Conversation starter:** *"Service calls are losing money on average. Here are the three that went most over budget and why."*
+
+---
+
+### Infrastructure (Throughout Phase 2)
+- Python environment setup (one-time, ~1 hour)
+- Scheduled task runner (cron or Windows Task Scheduler)
+- Owner's Dashboard v1: Monday morning email pulling from all three pipelines
+- Document everything: every pipeline has a runbook
 
 ### Success Criteria
-The owner reads the Monday dashboard and says: *"I didn't know that."* or *"I knew that, but now I don't have to think to know it."*
+The owner sees a number he didn't know, names a customer he needs to call, or avoids a compliance problem he didn't see coming.
 
 ---
 
 ## Phase 3: Navigate (Days 61–90)
-*Goal: Turn the single win into a system.*
+*Goal: Extend into retail electric and build the full owner dashboard.*
 
 ### Activities
-- Job costing pipeline: estimates → actuals → margin report → automated weekly summary
-- Customer renewal alerts: 90/60/30-day pipeline for retail electric customer contracts
-- First RCA: pick one job that went over budget and trace it back through the data
-- Power BI dashboard standing up (if the owner wants visual exploration vs. email delivery)
+- Customer renewal pipeline: 90/60/30-day alert system for retail electric contracts
+- Retail rate spread monitoring: margin dashboard by account tier and zone
+- Power BI dashboard (if the owner wants visual drill-down vs. email delivery)
+- Crew utilization tracking from scheduling data
 - Retrospective: what worked, what didn't, what's next
 
 ### Deliverables
-- **Job Cost ETL Pipeline**: running weekly, feeding the owner dashboard
-- **Customer Renewal Alert System**: automated emails when accounts hit 90/60/30-day windows
-- **First Written RCA**: one over-budget job, fully traced, with a recommendation
+- **Customer Renewal Alert System**: no contract slips through uncontacted
+- **Rate Spread Monitor**: alert when margin compresses below threshold
+- **Owner's Dashboard v2**: all six pipelines feeding one Monday morning view
 - **Phase 4 Proposal**: what the next 90 days should look like
 
 ### Success Criteria
-The owner can answer *"Which job types are most profitable?"* by looking at a dashboard instead of thinking about it.
+The owner can answer *"Which job types are most profitable?"* and *"Which customers are about to leave?"* by looking at a dashboard instead of thinking about it.
 
 ---
 

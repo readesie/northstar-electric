@@ -1,0 +1,55 @@
+employee_id,employee_name,role,certification,issuing_authority,expiration_date,renewal_frequency
+EMP-001,Mike Hargrove,Master Electrician,Electrical License,State,2026-05-15,Annual
+EMP-001,Mike Hargrove,Master Electrician,OSHA 30,Federal,2026-11-28,3 years
+EMP-001,Mike Hargrove,Master Electrician,Arc Flash Safety,State,2026-07-23,2 years
+EMP-001,Mike Hargrove,Master Electrician,CPR/First Aid,Red Cross,2027-10-02,2 years
+EMP-001,Mike Hargrove,Master Electrician,Confined Space Entry,OSHA,2027-05-16,Annual
+EMP-002,Dana Kowalski,Journeyman Electrician,Electrical License,State,2027-07-21,Annual
+EMP-002,Dana Kowalski,Journeyman Electrician,OSHA 30,Federal,2026-05-14,3 years
+EMP-002,Dana Kowalski,Journeyman Electrician,Arc Flash Safety,State,2026-06-17,2 years
+EMP-002,Dana Kowalski,Journeyman Electrician,CPR/First Aid,Red Cross,2026-07-23,2 years
+EMP-002,Dana Kowalski,Journeyman Electrician,Commercial Driver License,State,2027-08-06,4 years
+EMP-002,Dana Kowalski,Journeyman Electrician,Confined Space Entry,OSHA,2026-05-06,Annual
+EMP-003,Troy Simmons,Journeyman Electrician,Electrical License,State,2027-10-08,Annual
+EMP-003,Troy Simmons,Journeyman Electrician,OSHA 30,Federal,2028-04-22,3 years
+EMP-003,Troy Simmons,Journeyman Electrician,Arc Flash Safety,State,2028-02-16,2 years
+EMP-003,Troy Simmons,Journeyman Electrician,CPR/First Aid,Red Cross,2026-03-28,2 years
+EMP-003,Troy Simmons,Journeyman Electrician,Confined Space Entry,OSHA,2026-08-24,Annual
+EMP-004,Lena Patel,Apprentice,Electrical License,State,2026-06-18,Annual
+EMP-004,Lena Patel,Apprentice,OSHA 30,Federal,2027-07-08,3 years
+EMP-004,Lena Patel,Apprentice,Arc Flash Safety,State,2026-07-01,2 years
+EMP-004,Lena Patel,Apprentice,CPR/First Aid,Red Cross,2028-02-25,2 years
+EMP-004,Lena Patel,Apprentice,Confined Space Entry,OSHA,2026-05-21,Annual
+EMP-005,Carlos Vega,Master Electrician,Electrical License,State,2026-08-26,Annual
+EMP-005,Carlos Vega,Master Electrician,OSHA 30,Federal,2026-05-14,3 years
+EMP-005,Carlos Vega,Master Electrician,Arc Flash Safety,State,2026-06-09,2 years
+EMP-005,Carlos Vega,Master Electrician,CPR/First Aid,Red Cross,2026-07-01,2 years
+EMP-005,Carlos Vega,Master Electrician,Commercial Driver License,State,2028-02-27,4 years
+EMP-005,Carlos Vega,Master Electrician,Confined Space Entry,OSHA,2026-09-17,Annual
+EMP-006,Beth Nguyen,Journeyman Electrician,Electrical License,State,2026-06-20,Annual
+EMP-006,Beth Nguyen,Journeyman Electrician,OSHA 30,Federal,2026-10-17,3 years
+EMP-006,Beth Nguyen,Journeyman Electrician,Arc Flash Safety,State,2026-06-17,2 years
+EMP-006,Beth Nguyen,Journeyman Electrician,CPR/First Aid,Red Cross,2026-07-15,2 years
+EMP-006,Beth Nguyen,Journeyman Electrician,Confined Space Entry,OSHA,2026-06-20,Annual
+EMP-007,Ray Okafor,Apprentice,Electrical License,State,2027-07-14,Annual
+EMP-007,Ray Okafor,Apprentice,OSHA 30,Federal,2026-07-05,3 years
+EMP-007,Ray Okafor,Apprentice,Arc Flash Safety,State,2028-03-24,2 years
+EMP-007,Ray Okafor,Apprentice,CPR/First Aid,Red Cross,2026-07-17,2 years
+EMP-007,Ray Okafor,Apprentice,Commercial Driver License,State,2026-06-15,4 years
+EMP-007,Ray Okafor,Apprentice,Confined Space Entry,OSHA,2026-05-04,Annual
+EMP-008,Sam Deluca,Foreman,Electrical License,State,2026-07-02,Annual
+EMP-008,Sam Deluca,Foreman,OSHA 30,Federal,2027-04-13,3 years
+EMP-008,Sam Deluca,Foreman,Arc Flash Safety,State,2026-05-30,2 years
+EMP-008,Sam Deluca,Foreman,CPR/First Aid,Red Cross,2026-04-03,2 years
+EMP-008,Sam Deluca,Foreman,Confined Space Entry,OSHA,2026-05-15,Annual
+EMP-009,Jess Monroe,Journeyman Electrician,Electrical License,State,2027-12-20,Annual
+EMP-009,Jess Monroe,Journeyman Electrician,OSHA 30,Federal,2027-07-23,3 years
+EMP-009,Jess Monroe,Journeyman Electrician,Arc Flash Safety,State,2026-05-25,2 years
+EMP-009,Jess Monroe,Journeyman Electrician,CPR/First Aid,Red Cross,2027-10-15,2 years
+EMP-009,Jess Monroe,Journeyman Electrician,Commercial Driver License,State,2027-06-11,4 years
+EMP-009,Jess Monroe,Journeyman Electrician,Confined Space Entry,OSHA,2028-03-04,Annual
+EMP-010,Al Kopta,Master Electrician,Electrical License,State,2026-07-16,Annual
+EMP-010,Al Kopta,Master Electrician,OSHA 30,Federal,2026-06-29,3 years
+EMP-010,Al Kopta,Master Electrician,Arc Flash Safety,State,2026-07-06,2 years
+EMP-010,Al Kopta,Master Electrician,CPR/First Aid,Red Cross,2026-06-15,2 years
+EMP-010,Al Kopta,Master Electrician,Confined Space Entry,OSHA,2027-07-31,Annual

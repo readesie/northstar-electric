@@ -1,0 +1,55 @@
+employee_id,employee_name,role,certification,issuing_authority,expiration_date,days_remaining,alert_tier,renewal_frequency
+EMP-003,Troy Simmons,Journeyman Electrician,CPR/First Aid,Red Cross,2026-03-28,-31,🔴 EXPIRED,2 years
+EMP-008,Sam Deluca,Foreman,CPR/First Aid,Red Cross,2026-04-03,-25,🔴 EXPIRED,2 years
+EMP-007,Ray Okafor,Apprentice,Confined Space Entry,OSHA,2026-05-04,6,🔴 RED,Annual
+EMP-002,Dana Kowalski,Journeyman Electrician,Confined Space Entry,OSHA,2026-05-06,8,🔴 RED,Annual
+EMP-002,Dana Kowalski,Journeyman Electrician,OSHA 30,Federal,2026-05-14,16,🔴 RED,3 years
+EMP-005,Carlos Vega,Master Electrician,OSHA 30,Federal,2026-05-14,16,🔴 RED,3 years
+EMP-001,Mike Hargrove,Master Electrician,Electrical License,State,2026-05-15,17,🔴 RED,Annual
+EMP-008,Sam Deluca,Foreman,Confined Space Entry,OSHA,2026-05-15,17,🔴 RED,Annual
+EMP-004,Lena Patel,Apprentice,Confined Space Entry,OSHA,2026-05-21,23,🔴 RED,Annual
+EMP-009,Jess Monroe,Journeyman Electrician,Arc Flash Safety,State,2026-05-25,27,🔴 RED,2 years
+EMP-008,Sam Deluca,Foreman,Arc Flash Safety,State,2026-05-30,32,🟠 AMBER,2 years
+EMP-005,Carlos Vega,Master Electrician,Arc Flash Safety,State,2026-06-09,42,🟠 AMBER,2 years
+EMP-007,Ray Okafor,Apprentice,Commercial Driver License,State,2026-06-15,48,🟠 AMBER,4 years
+EMP-010,Al Kopta,Master Electrician,CPR/First Aid,Red Cross,2026-06-15,48,🟠 AMBER,2 years
+EMP-002,Dana Kowalski,Journeyman Electrician,Arc Flash Safety,State,2026-06-17,50,🟠 AMBER,2 years
+EMP-006,Beth Nguyen,Journeyman Electrician,Arc Flash Safety,State,2026-06-17,50,🟠 AMBER,2 years
+EMP-004,Lena Patel,Apprentice,Electrical License,State,2026-06-18,51,🟠 AMBER,Annual
+EMP-006,Beth Nguyen,Journeyman Electrician,Electrical License,State,2026-06-20,53,🟠 AMBER,Annual
+EMP-006,Beth Nguyen,Journeyman Electrician,Confined Space Entry,OSHA,2026-06-20,53,🟠 AMBER,Annual
+EMP-010,Al Kopta,Master Electrician,OSHA 30,Federal,2026-06-29,62,🟡 YELLOW,3 years
+EMP-004,Lena Patel,Apprentice,Arc Flash Safety,State,2026-07-01,64,🟡 YELLOW,2 years
+EMP-005,Carlos Vega,Master Electrician,CPR/First Aid,Red Cross,2026-07-01,64,🟡 YELLOW,2 years
+EMP-008,Sam Deluca,Foreman,Electrical License,State,2026-07-02,65,🟡 YELLOW,Annual
+EMP-007,Ray Okafor,Apprentice,OSHA 30,Federal,2026-07-05,68,🟡 YELLOW,3 years
+EMP-010,Al Kopta,Master Electrician,Arc Flash Safety,State,2026-07-06,69,🟡 YELLOW,2 years
+EMP-006,Beth Nguyen,Journeyman Electrician,CPR/First Aid,Red Cross,2026-07-15,78,🟡 YELLOW,2 years
+EMP-010,Al Kopta,Master Electrician,Electrical License,State,2026-07-16,79,🟡 YELLOW,Annual
+EMP-007,Ray Okafor,Apprentice,CPR/First Aid,Red Cross,2026-07-17,80,🟡 YELLOW,2 years
+EMP-001,Mike Hargrove,Master Electrician,Arc Flash Safety,State,2026-07-23,86,🟡 YELLOW,2 years
+EMP-002,Dana Kowalski,Journeyman Electrician,CPR/First Aid,Red Cross,2026-07-23,86,🟡 YELLOW,2 years
+EMP-003,Troy Simmons,Journeyman Electrician,Confined Space Entry,OSHA,2026-08-24,118,✅ OK,Annual
+EMP-005,Carlos Vega,Master Electrician,Electrical License,State,2026-08-26,120,✅ OK,Annual
+EMP-005,Carlos Vega,Master Electrician,Confined Space Entry,OSHA,2026-09-17,142,✅ OK,Annual
+EMP-006,Beth Nguyen,Journeyman Electrician,OSHA 30,Federal,2026-10-17,172,✅ OK,3 years
+EMP-001,Mike Hargrove,Master Electrician,OSHA 30,Federal,2026-11-28,214,✅ OK,3 years
+EMP-008,Sam Deluca,Foreman,OSHA 30,Federal,2027-04-13,350,✅ OK,3 years
+EMP-001,Mike Hargrove,Master Electrician,Confined Space Entry,OSHA,2027-05-16,383,✅ OK,Annual
+EMP-009,Jess Monroe,Journeyman Electrician,Commercial Driver License,State,2027-06-11,409,✅ OK,4 years
+EMP-004,Lena Patel,Apprentice,OSHA 30,Federal,2027-07-08,436,✅ OK,3 years
+EMP-007,Ray Okafor,Apprentice,Electrical License,State,2027-07-14,442,✅ OK,Annual
+EMP-002,Dana Kowalski,Journeyman Electrician,Electrical License,State,2027-07-21,449,✅ OK,Annual
+EMP-009,Jess Monroe,Journeyman Electrician,OSHA 30,Federal,2027-07-23,451,✅ OK,3 years
+EMP-010,Al Kopta,Master Electrician,Confined Space Entry,OSHA,2027-07-31,459,✅ OK,Annual
+EMP-002,Dana Kowalski,Journeyman Electrician,Commercial Driver License,State,2027-08-06,465,✅ OK,4 years
+EMP-001,Mike Hargrove,Master Electrician,CPR/First Aid,Red Cross,2027-10-02,522,✅ OK,2 years
+EMP-003,Troy Simmons,Journeyman Electrician,Electrical License,State,2027-10-08,528,✅ OK,Annual
+EMP-009,Jess Monroe,Journeyman Electrician,CPR/First Aid,Red Cross,2027-10-15,535,✅ OK,2 years
+EMP-009,Jess Monroe,Journeyman Electrician,Electrical License,State,2027-12-20,601,✅ OK,Annual
+EMP-003,Troy Simmons,Journeyman Electrician,Arc Flash Safety,State,2028-02-16,659,✅ OK,2 years
+EMP-004,Lena Patel,Apprentice,CPR/First Aid,Red Cross,2028-02-25,668,✅ OK,2 years
+EMP-005,Carlos Vega,Master Electrician,Commercial Driver License,State,2028-02-27,670,✅ OK,4 years
+EMP-009,Jess Monroe,Journeyman Electrician,Confined Space Entry,OSHA,2028-03-04,676,✅ OK,Annual
+EMP-007,Ray Okafor,Apprentice,Arc Flash Safety,State,2028-03-24,696,✅ OK,2 years
+EMP-003,Troy Simmons,Journeyman Electrician,OSHA 30,Federal,2028-04-22,725,✅ OK,3 years

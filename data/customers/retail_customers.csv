@@ -1,0 +1,31 @@
+customer_id,customer_name,account_tier,contract_start,contract_end,account_created,prior_renewals,zone,sell_rate_per_kwh
+RET-001,Blue Ridge Apartments,Small Commercial,2025-08-30,2027-08-20,2025-07-31,3,AEP,0.1068
+RET-002,Pioneer Logistics,Large Commercial,2025-09-18,2027-09-08,2025-08-19,1,PJM-E,0.1246
+RET-003,Clearwater Data Center,Residential,2025-09-23,2028-09-07,2025-08-24,4,AEP,0.0971
+RET-004,Ironworks Fabrication,Small Commercial,2024-03-13,2026-03-03,2024-02-12,1,PJM-W,0.0949
+RET-005,Westside Sports Complex,Small Commercial,2025-01-18,2026-01-13,2024-12-19,0,PJM-W,0.1327
+RET-006,Sunrise Childcare,Industrial,2023-05-22,2025-05-11,2023-04-22,4,AEP,0.1179
+RET-007,Cascade Office Park,Small Commercial,2024-05-06,2027-04-21,2024-04-06,3,PJM-W,0.11
+RET-008,Heritage Dental Group,Residential,2024-06-16,2026-06-06,2024-05-17,2,AEP,0.0915
+RET-009,Riverside Medical Center,Residential,2023-07-27,2025-07-16,2023-06-27,2,PJM-E,0.0916
+RET-010,Westside Sports Complex,Industrial,2025-08-26,2028-08-10,2025-07-27,3,AEP,0.1141
+RET-011,Heritage Dental Group,Small Commercial,2025-12-04,2027-11-24,2025-11-04,2,AEP,0.1104
+RET-012,Northfield Church,Residential,2025-04-24,2026-04-19,2025-03-25,2,AEP,0.092
+RET-013,Greenfield Brewery,Industrial,2025-03-10,2026-03-05,2025-02-08,3,AEP,0.1126
+RET-014,Harborview Hotel,Large Commercial,2025-04-07,2027-03-28,2025-03-08,3,PJM-E,0.1244
+RET-015,Clearwater Data Center,Large Commercial,2025-11-11,2028-10-26,2025-10-12,0,PJM-E,0.0924
+RET-016,Metro Auto Group,Small Commercial,2023-12-28,2025-12-17,2023-11-28,2,PJM-W,0.1154
+RET-017,Pioneer Logistics,Industrial,2025-05-13,2027-05-03,2025-04-13,1,AEP,0.1213
+RET-018,Crossroads Distribution,Industrial,2025-09-06,2027-08-27,2025-08-07,2,PJM-W,0.1195
+RET-019,Oakdale Municipal Bldg,Industrial,2025-08-19,2028-08-03,2025-07-20,4,PJM-E,0.0889
+RET-020,Tri-County Storage,Large Commercial,2024-06-04,2025-05-30,2024-05-05,3,PJM-W,0.0986
+RET-021,Oak Park HOA,Large Commercial,2025-05-21,2026-05-16,2025-04-21,0,AEP,0.1242
+RET-022,Cascade Office Park,Small Commercial,2025-12-11,2028-11-25,2025-11-11,4,PJM-E,0.0952
+RET-023,Sunrise Childcare,Small Commercial,2025-02-21,2028-02-06,2025-01-22,3,PJM-W,0.1073
+RET-024,Westside Sports Complex,Large Commercial,2024-10-28,2026-10-18,2024-09-28,3,PJM-W,0.1131
+RET-025,Tri-County Storage,Large Commercial,2024-06-03,2026-05-24,2024-05-04,4,PJM-E,0.1097
+RET-026,Buckeye Industrial Supply,Industrial,2024-07-29,2026-07-19,2024-06-29,1,PJM-W,0.1257
+RET-027,Riverside Medical Center,Industrial,2025-05-19,2027-05-09,2025-04-19,2,AEP,0.1319
+RET-028,Oak Park HOA,Small Commercial,2025-06-16,2027-06-06,2025-05-17,2,PJM-E,0.1305
+RET-029,Oak Park HOA,Small Commercial,2025-05-01,2027-04-21,2025-04-01,3,PJM-E,0.1317
+RET-030,Stonegate Retail Plaza,Large Commercial,2023-10-31,2024-10-25,2023-10-01,1,PJM-E,0.1347
