@@ -1,20 +1,19 @@
-# ✦ NORTH STAR ✦
+# ⭐ NorthStar Electric
 ## *A Data Engineering Value Proposition for Northstar Electric*
+<p align="center">
+  <img src="assets/northstar_electric_copilot_logo.png" alt="NorthStar Electric" width="260"/>
+</p>
 
-```
-                        ·
-                       ···
-                      ·····
-                    ····★····
-                      ·····
-                       ···
-                        ·
+<p align="center">
+  <strong>"Dad built it with his hands. We'll keep it growing with data."</strong>
+</p>
 
-        Every great journey needs a fixed point to navigate by.
-        This is mine — and yours.
-```
-
-> **"Dad built it with his hands. We'll keep it growing with data."**
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.11+-blue?logo=python" />
+  <img src="https://img.shields.io/badge/License-MIT-green" />
+  <img src="https://img.shields.io/badge/Status-Active-brightgreen" />
+  <img src="https://img.shields.io/badge/SLA-99%25%2B-gold" />
+</p>
 
 ---
 
